@@ -1,0 +1,105 @@
+/* === Global Reset === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* === General Body Styling === */
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
+}
+
+/* === Header Section === */
+.site-header {
+  background: #004d99;
+  color: #fff;
+  padding: 1rem;
+  text-align: center;
+}
+
+/* Flexbox for navigation bar */
+.nav-bar ul {
+  display: flex;              /* Flexbox makes items sit side by side */
+  justify-content: center;    /* Center items horizontally */
+  list-style: none;
+  gap: 1rem;                  /* Space between links */
+  margin-top: 0.5rem;
+}
+
+.nav-bar a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+}
+
+/* === Hero Section (Flexbox) === */
+.hero {
+  display: flex;               /* Flexbox centers content */
+  justify-content: center;
+  align-items: center;
+  height: 250px;
+  background: lightblue;
+  text-align: center;
+}
+
+.hero-text {
+  background: white;
+  padding: 1rem;
+  border-radius: 6px;
+}
+
+/* === Grid Section === */
+.grid-section {
+  padding: 2rem;
+  text-align: center;
+}
+
+.grid-container {
+  display: grid;                     /* Enables Grid layout */
+  grid-template-columns: repeat(4, 1fr); /* 4 equal columns */
+  gap: 1rem;                         /* Space between grid items */
+  margin-top: 1rem;
+}
+
+.grid-item {
+  background: #e6f2ff;
+  padding: 2rem;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+/* === Footer === */
+.site-footer {
+  background: #004d99;
+  color: #fff;
+  text-align: center;
+  padding: 1rem;
+}
+
+/* === Responsive Design === */
+
+/* Tablets (max width 900px) */
+@media (max-width: 900px) {
+  .grid-container {
+    grid-template-columns: repeat(2, 1fr); /* 2 columns instead of 4 */
+  }
+
+  .nav-bar ul {
+    flex-direction: column;  /* Stack links vertically */
+    align-items: center;
+  }
+}
+
+/* Mobile Phones (max width 600px) */
+@media (max-width: 600px) {
+  .grid-container {
+    grid-template-columns: 1fr; /* 1 column */
+  }
+
+  .hero {
+    height: 180px;
+  }
+}
